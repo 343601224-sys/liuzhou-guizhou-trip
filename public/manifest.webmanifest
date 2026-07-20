@@ -1,0 +1,14 @@
+{
+  "name": "柳州×贵州5天旅行攻略",
+  "short_name": "柳黔旅行",
+  "description": "广州出发，柳州2天、贵州3天的手机旅行攻略。",
+  "start_url": "/liuzhou-guizhou-trip/",
+  "scope": "/liuzhou-guizhou-trip/",
+  "display": "standalone",
+  "background_color": "#f2f0e8",
+  "theme_color": "#6f8376",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
